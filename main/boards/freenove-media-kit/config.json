@@ -1,0 +1,14 @@
+{
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "freenove-media-kit",
+            "sdkconfig_append": [
+                "CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/16m.csv\"",
+                "CONFIG_LANGUAGE_EN_US=y",
+                "CONFIG_OTA_URL=\"http://adv.glyndavies.co.uk:8060/xiaozhi/ota/\""
+            ]
+        }
+    ]
+}
